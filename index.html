@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="header">
+        <h2>Premium Products</h2>
+        <div class="logo">
+            <button class="cart-btn" onclick="togglecart()">Cart
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+</div>
+        <div class="hero">
+            <h1>Premium Audio Products</h1>
+            <p>Quality Sound for everyone</p>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        
+
+
+  
+    <div class="cart-model" id="cartModel">
+            <div class="cart-content">
+                <div class="cart-header">Your Cart</div>
+                <div id="cartItems"></div>
+                <div class="cart-total">
+                    <span>Total: </span>
+                    <span id="cartTotal">$0</span>
+                </div>
+                <button class="close-btn" onclick="togglecart()"> Close</button>
+            </div>
+        </div>
+</body>
+</html>
